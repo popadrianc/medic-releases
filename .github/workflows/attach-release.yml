@@ -1,0 +1,33 @@
+name: Atașează arhiva la release
+
+on:
+  push:
+    branches: ['upload/**']
+
+permissions:
+  contents: write
+
+concurrency: attach-release
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Încarcă arhiva și publică versiunea
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          archives=(actualizare-cumulativa-v*.zip)
+          [ "${#archives[@]}" -eq 1 ] || { echo "Ramura trebuie să conțină exact o arhivă."; exit 1; }
+          file="${archives[0]}"
+          [[ "$file" =~ ^actualizare-cumulativa-v([0-9]+\.[0-9]+(\.[0-9]+)?)\.zip$ ]] || { echo "Nume de arhivă invalid."; exit 1; }
+          tag="v${BASH_REMATCH[1]}"
+          [ "$BRANCH" = "upload/$tag" ] || { echo "Ramura nu corespunde versiunii."; exit 1; }
+          sha256sum --check --strict "$file.sha256"
+          gh release upload "$tag" "$file" --clobber
+          gh release edit "$tag" --draft=false
+          git push origin --delete "$BRANCH"
