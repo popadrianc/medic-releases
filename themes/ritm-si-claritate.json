@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "ritm-si-claritate",
+ "name": "Ritm și Claritate",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Precizia diagnosticului într-o atmosferă senină: albastru-petrol, alb-perlă și nisip auriu, cu titluri Newsreader.",
+ "fonts": {
+  "display": "newsreader",
+  "sans": "jakarta"
+ },
+ "radius": 6,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Petrol și nisip",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#192a35",
+    "card": "#ffffff",
+    "navy": "#183b4e",
+    "navy-light": "#27546b",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#eff4f7",
+    "muted": "#f4f7f9",
+    "muted-fg": "#5d6e79",
+    "gold": "#c8a870",
+    "gold-fg": "#183b4e",
+    "border": "#dce4ea"
+   }
+  },
+  {
+   "id": "marin",
+   "name": "Marin",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#18293b",
+    "card": "#ffffff",
+    "navy": "#16385c",
+    "navy-light": "#2a507a",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#eff4f9",
+    "muted": "#f4f7fa",
+    "muted-fg": "#5f6d7d",
+    "gold": "#c8a870",
+    "gold-fg": "#16385c",
+    "border": "#dee3e9"
+   }
+  },
+  {
+   "id": "salvie",
+   "name": "Salvie",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#1e2b25",
+    "card": "#ffffff",
+    "navy": "#223d32",
+    "navy-light": "#375648",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#eff5f2",
+    "muted": "#f4f8f6",
+    "muted-fg": "#626f69",
+    "gold": "#c8a870",
+    "gold-fg": "#223d32",
+    "border": "#dde5e1"
+   }
+  },
+  {
+   "id": "pruna",
+   "name": "Prună",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#30232e",
+    "card": "#ffffff",
+    "navy": "#452d43",
+    "navy-light": "#60435d",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#f6f1f6",
+    "muted": "#f9f5f8",
+    "muted-fg": "#736772",
+    "gold": "#c8a870",
+    "gold-fg": "#452d43",
+    "border": "#e7e0e6"
+   }
+  },
+  {
+   "id": "grafit",
+   "name": "Grafit",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#26282a",
+    "card": "#ffffff",
+    "navy": "#34373c",
+    "navy-light": "#4b4e55",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#f0f3f9",
+    "muted": "#f5f7fa",
+    "muted-fg": "#6a6b6e",
+    "gold": "#c8a870",
+    "gold-fg": "#34373c",
+    "border": "#dfe3ea"
+   }
+  },
+  {
+   "id": "indigo",
+   "name": "Indigo",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#24253c",
+    "card": "#ffffff",
+    "navy": "#31315c",
+    "navy-light": "#47487a",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#f2f3f9",
+    "muted": "#f6f6fa",
+    "muted-fg": "#68697d",
+    "gold": "#c8a870",
+    "gold-fg": "#31315c",
+    "border": "#e1e2e9"
+   }
+  },
+  {
+   "id": "cacao",
+   "name": "Cacao",
+   "colors": {
+    "bg": "#fbfdfe",
+    "fg": "#32241d",
+    "card": "#ffffff",
+    "navy": "#4a3022",
+    "navy-light": "#654636",
+    "navy-fg": "#f7f9fa",
+    "secondary": "#f8f2ef",
+    "muted": "#faf6f4",
+    "muted-fg": "#766861",
+    "gold": "#c8a870",
+    "gold-fg": "#4a3022",
+    "border": "#e9e1dd"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:500;letter-spacing:0}h1{font-size:2.07rem}h2{font-size:1.71rem}h3{font-size:1.188rem}.display-2{font-size:1.44rem}.brand-name{font-size:1.035rem}.hero h1{font-size:2.25rem}.stats dt{font-size:1.62rem}.hero-doctor{font-size:clamp(1.44rem,3.60vw,2.16rem)}.day strong{font-size:1.17rem}.month-nav strong{font-size:1.035rem}.ft-phone{font-size:1.71rem}.ft-name,.ft-c .ft-name{font-size:1.44rem}.ftx-name{font-size:1.485rem}.legal h2{font-size:1.575rem}@media(max-width:640px){.legal h2{font-size:1.305rem}}@media(min-width:640px){h1{font-size:2.52rem}h2{font-size:1.89rem}}@media(min-width:768px){.hero h1{font-size:3.06rem}.stats dt{font-size:1.98rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 8s cubic-bezier(.22,1,.36,1) both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 800ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:110ms}.hero h1{animation-delay:220ms}.hero .lead{animation-delay:330ms}.hero-cta{animation-delay:440ms}.hero .stats{animation-delay:550ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 550ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:4s}}}@keyframes th-photo{from{opacity:0.3;transform:scale(1.05)}to{opacity:1;transform:scale(1)}}@keyframes th-photo-s{from{opacity:0.3;transform:scale(1.025)}to{opacity:1;transform:scale(1.000)}}@keyframes th-rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+}

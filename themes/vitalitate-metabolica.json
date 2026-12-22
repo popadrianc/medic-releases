@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "vitalitate-metabolica",
+ "name": "Vitalitate Metabolică",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Energie echilibrată și profesionalism cald: verde-brad, alb-unt și argilă caldă, cu titluri Fraunces.",
+ "fonts": {
+  "display": "fraunces",
+  "sans": "worksans"
+ },
+ "radius": 6,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Brad și argilă",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#1c2622",
+    "card": "#ffffff",
+    "navy": "#1b3b2f",
+    "navy-light": "#2d5647",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#f1f3ee",
+    "muted": "#f5f6f2",
+    "muted-fg": "#5c6862",
+    "gold": "#b86f52",
+    "gold-fg": "#121a17",
+    "border": "#dee3dc"
+   }
+  },
+  {
+   "id": "petrol",
+   "name": "Petrol",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#13262f",
+    "card": "#ffffff",
+    "navy": "#0d394a",
+    "navy-light": "#245367",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#edf3f6",
+    "muted": "#f2f6f8",
+    "muted-fg": "#566870",
+    "gold": "#b86f52",
+    "gold-fg": "#071b23",
+    "border": "#dbe3e7"
+   }
+  },
+  {
+   "id": "marin",
+   "name": "Marin",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#142537",
+    "card": "#ffffff",
+    "navy": "#133559",
+    "navy-light": "#284f78",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#eef3f8",
+    "muted": "#f3f6f9",
+    "muted-fg": "#596676",
+    "gold": "#b86f52",
+    "gold-fg": "#09192a",
+    "border": "#dde2e8"
+   }
+  },
+  {
+   "id": "maslin",
+   "name": "Măslin",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#212618",
+    "card": "#ffffff",
+    "navy": "#2e381e",
+    "navy-light": "#465133",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#f1f3ed",
+    "muted": "#f5f6f2",
+    "muted-fg": "#62675a",
+    "gold": "#b86f52",
+    "gold-fg": "#151a0d",
+    "border": "#e0e2db"
+   }
+  },
+  {
+   "id": "pruna",
+   "name": "Prună",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#2b1f2a",
+    "card": "#ffffff",
+    "navy": "#422a40",
+    "navy-light": "#5e425b",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#f5f0f5",
+    "muted": "#f8f4f7",
+    "muted-fg": "#6c606b",
+    "gold": "#b86f52",
+    "gold-fg": "#1f131e",
+    "border": "#e5dfe4"
+   }
+  },
+  {
+   "id": "grafit",
+   "name": "Grafit",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#222326",
+    "card": "#ffffff",
+    "navy": "#313439",
+    "navy-light": "#4a4d53",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#eff2f8",
+    "muted": "#f4f5f9",
+    "muted-fg": "#636567",
+    "gold": "#b86f52",
+    "gold-fg": "#17181b",
+    "border": "#dee1e8"
+   }
+  },
+  {
+   "id": "cacao",
+   "name": "Cacao",
+   "colors": {
+    "bg": "#fdfcf9",
+    "fg": "#2e2019",
+    "card": "#ffffff",
+    "navy": "#472d1f",
+    "navy-light": "#634435",
+    "navy-fg": "#f8f9f5",
+    "secondary": "#f7f1ee",
+    "muted": "#f9f5f3",
+    "muted-fg": "#6f615b",
+    "gold": "#b86f52",
+    "gold-fg": "#21150e",
+    "border": "#e7dfdc"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:500;letter-spacing:0}h1{font-size:1.932rem}h2{font-size:1.596rem}h3{font-size:1.15rem}.display-2{font-size:1.344rem}.brand-name{font-size:0.966rem}.hero h1{font-size:2.1rem}.stats dt{font-size:1.512rem}.hero-doctor{font-size:clamp(1.344rem,3.36vw,2.016rem)}.day strong{font-size:1.092rem}.month-nav strong{font-size:0.966rem}.ft-phone{font-size:1.596rem}.ft-name,.ft-c .ft-name{font-size:1.344rem}.ftx-name{font-size:1.386rem}.legal h2{font-size:1.47rem}@media(max-width:640px){.legal h2{font-size:1.218rem}}@media(min-width:640px){h1{font-size:2.352rem}h2{font-size:1.764rem}}@media(min-width:768px){.hero h1{font-size:2.856rem}.stats dt{font-size:1.848rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 18s cubic-bezier(.22,1,.36,1) both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 700ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:110ms}.hero h1{animation-delay:220ms}.hero .lead{animation-delay:330ms}.hero-cta{animation-delay:440ms}.hero .stats{animation-delay:550ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 550ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:9s}}}@keyframes th-photo{from{opacity:0.7;transform:scale(1)}to{opacity:1;transform:scale(1.06)}}@keyframes th-photo-s{from{opacity:0.7;transform:scale(1.000)}to{opacity:1;transform:scale(1.030)}}@keyframes th-rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}.btn{transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease}.cols-3 .card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}.cols-3 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}.gallery img:hover{transform:scale(1.03)}.nav-desktop a{position:relative}.nav-desktop a:hover,.nav-desktop a.is-active{border-color:transparent}.nav-desktop a::after{content:\"\";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.22,1,.36,1)}.nav-desktop a:hover::after,.nav-desktop a.is-active::after{transform:scaleX(1)}@media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.cols-3 .card,.gallery img,.section .photo{animation:th-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 22%}.site-header{animation:th-header linear both;animation-timeline:scroll();animation-range:0 140px}}}@keyframes th-reveal{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}@keyframes th-header{to{box-shadow:0 10px 28px -22px rgba(0,0,0,.5)}}.hero .gold,.hero-doctor,.stats dt,.surface-navy .gold,.ft-phone{color:color-mix(in srgb,var(--gold) 68%,#fff)}"
+}

@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "caldura-de-chihlimbar",
+ "name": "Căldură de Chihlimbar",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Primitoare, caldă și ancorată: cărbune cald, ivoriu și chihlimbar mat, cu titluri Lora.",
+ "fonts": {
+  "display": "lora",
+  "sans": "inter"
+ },
+ "radius": 6,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Cărbune și chihlimbar",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#24211e",
+    "card": "#ffffff",
+    "navy": "#2d2926",
+    "navy-light": "#47413c",
+    "navy-fg": "#faf7f2",
+    "secondary": "#f3eee6",
+    "muted": "#f6f3ee",
+    "muted-fg": "#69625b",
+    "gold": "#b98042",
+    "gold-fg": "#24211e",
+    "border": "#e5dfd6"
+   }
+  },
+  {
+   "id": "cacao",
+   "name": "Cacao",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#2c1e17",
+    "card": "#ffffff",
+    "navy": "#3c2315",
+    "navy-light": "#583a2b",
+    "navy-fg": "#faf7f2",
+    "secondary": "#f4edea",
+    "muted": "#f6f2f1",
+    "muted-fg": "#6e605a",
+    "gold": "#b98042",
+    "gold-fg": "#2c1e17",
+    "border": "#e6deda"
+   }
+  },
+  {
+   "id": "grafit",
+   "name": "Grafit",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#202224",
+    "card": "#ffffff",
+    "navy": "#272a2f",
+    "navy-light": "#3f4248",
+    "navy-fg": "#faf7f2",
+    "secondary": "#eceff4",
+    "muted": "#f2f3f7",
+    "muted-fg": "#626366",
+    "gold": "#b98042",
+    "gold-fg": "#202224",
+    "border": "#dde0e7"
+   }
+  },
+  {
+   "id": "salvie",
+   "name": "Salvie",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#18251f",
+    "card": "#ffffff",
+    "navy": "#153025",
+    "navy-light": "#2b4a3c",
+    "navy-fg": "#faf7f2",
+    "secondary": "#eaf0ed",
+    "muted": "#f1f5f3",
+    "muted-fg": "#5a6761",
+    "gold": "#b98042",
+    "gold-fg": "#18251f",
+    "border": "#dae2de"
+   }
+  },
+  {
+   "id": "petrol",
+   "name": "Petrol",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#11252d",
+    "card": "#ffffff",
+    "navy": "#012f3f",
+    "navy-light": "#18485c",
+    "navy-fg": "#faf7f2",
+    "secondary": "#e9f0f3",
+    "muted": "#f0f4f6",
+    "muted-fg": "#55666f",
+    "gold": "#b98042",
+    "gold-fg": "#11252d",
+    "border": "#d9e1e5"
+   }
+  },
+  {
+   "id": "pruna",
+   "name": "Prună",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#291d28",
+    "card": "#ffffff",
+    "navy": "#382036",
+    "navy-light": "#533750",
+    "navy-fg": "#faf7f2",
+    "secondary": "#f2edf1",
+    "muted": "#f5f2f5",
+    "muted-fg": "#6b5f6a",
+    "gold": "#b98042",
+    "gold-fg": "#291d28",
+    "border": "#e4dee3"
+   }
+  },
+  {
+   "id": "bordo",
+   "name": "Bordo",
+   "colors": {
+    "bg": "#fdfbf7",
+    "fg": "#33191c",
+    "card": "#ffffff",
+    "navy": "#481720",
+    "navy-light": "#672d36",
+    "navy-fg": "#faf7f2",
+    "secondary": "#f4eded",
+    "muted": "#f7f2f2",
+    "muted-fg": "#735d5f",
+    "gold": "#b98042",
+    "gold-fg": "#33191c",
+    "border": "#e6ddde"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:500;letter-spacing:0}h1{font-size:1.932rem}h2{font-size:1.596rem}h3{font-size:1.15rem}.display-2{font-size:1.344rem}.brand-name{font-size:0.966rem}.hero h1{font-size:2.1rem}.stats dt{font-size:1.512rem}.hero-doctor{font-size:clamp(1.344rem,3.36vw,2.016rem)}.day strong{font-size:1.092rem}.month-nav strong{font-size:0.966rem}.ft-phone{font-size:1.596rem}.ft-name,.ft-c .ft-name{font-size:1.344rem}.ftx-name{font-size:1.386rem}.legal h2{font-size:1.47rem}@media(max-width:640px){.legal h2{font-size:1.218rem}}@media(min-width:640px){h1{font-size:2.352rem}h2{font-size:1.764rem}}@media(min-width:768px){.hero h1{font-size:2.856rem}.stats dt{font-size:1.848rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 10s cubic-bezier(.22,1,.36,1) both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 800ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:120ms}.hero h1{animation-delay:240ms}.hero .lead{animation-delay:360ms}.hero-cta{animation-delay:480ms}.hero .stats{animation-delay:600ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 600ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:5s}}}@keyframes th-photo{from{opacity:1;transform:scale(1)}to{opacity:1;transform:scale(1.04)}}@keyframes th-photo-s{from{opacity:1;transform:scale(1.000)}to{opacity:1;transform:scale(1.020)}}@keyframes th-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+}

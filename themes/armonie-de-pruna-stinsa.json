@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "armonie-de-pruna-stinsa",
+ "name": "Armonie de Prună Stinsă",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Rafinată, empatică și discretă: prună-ardezie, alabastru cald și accente șampanie, cu titluri Cormorant Garamond.",
+ "fonts": {
+  "display": "cormorant",
+  "sans": "dmsans"
+ },
+ "radius": 6,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Prună și șampanie",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#272027",
+    "card": "#ffffff",
+    "navy": "#3d2b3d",
+    "navy-light": "#574157",
+    "navy-fg": "#faf7f8",
+    "secondary": "#f4eff0",
+    "muted": "#f7f4f5",
+    "muted-fg": "#6c616c",
+    "gold": "#c5a678",
+    "gold-fg": "#272027",
+    "border": "#e6dfe2"
+   }
+  },
+  {
+   "id": "bordo",
+   "name": "Bordo",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#341a1d",
+    "card": "#ffffff",
+    "navy": "#511f28",
+    "navy-light": "#6f353e",
+    "navy-fg": "#faf7f8",
+    "secondary": "#f6eeef",
+    "muted": "#f8f4f4",
+    "muted-fg": "#755e60",
+    "gold": "#c5a678",
+    "gold-fg": "#341a1d",
+    "border": "#e8dfdf"
+   }
+  },
+  {
+   "id": "indigo",
+   "name": "Indigo",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#202036",
+    "card": "#ffffff",
+    "navy": "#2d2c57",
+    "navy-light": "#434375",
+    "navy-fg": "#faf7f8",
+    "secondary": "#eff0f6",
+    "muted": "#f4f5f8",
+    "muted-fg": "#626376",
+    "gold": "#c5a678",
+    "gold-fg": "#202036",
+    "border": "#e0e1e8"
+   }
+  },
+  {
+   "id": "petrol",
+   "name": "Petrol",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#12262e",
+    "card": "#ffffff",
+    "navy": "#0b3748",
+    "navy-light": "#215063",
+    "navy-fg": "#faf7f8",
+    "secondary": "#ebf2f5",
+    "muted": "#f2f6f8",
+    "muted-fg": "#576870",
+    "gold": "#c5a678",
+    "gold-fg": "#12262e",
+    "border": "#dbe3e7"
+   }
+  },
+  {
+   "id": "salvie",
+   "name": "Salvie",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#192620",
+    "card": "#ffffff",
+    "navy": "#1d392d",
+    "navy-light": "#325144",
+    "navy-fg": "#faf7f8",
+    "secondary": "#ecf2ef",
+    "muted": "#f2f6f4",
+    "muted-fg": "#5c6963",
+    "gold": "#c5a678",
+    "gold-fg": "#192620",
+    "border": "#dce3e0"
+   }
+  },
+  {
+   "id": "grafit",
+   "name": "Grafit",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#212325",
+    "card": "#ffffff",
+    "navy": "#303237",
+    "navy-light": "#474a50",
+    "navy-fg": "#faf7f8",
+    "secondary": "#eef1f6",
+    "muted": "#f3f5f8",
+    "muted-fg": "#646568",
+    "gold": "#c5a678",
+    "gold-fg": "#212325",
+    "border": "#dee1e8"
+   }
+  },
+  {
+   "id": "cacao",
+   "name": "Cacao",
+   "colors": {
+    "bg": "#fcfbf9",
+    "fg": "#2d1f18",
+    "card": "#ffffff",
+    "navy": "#452b1e",
+    "navy-light": "#604232",
+    "navy-fg": "#faf7f8",
+    "secondary": "#f5efec",
+    "muted": "#f8f4f2",
+    "muted-fg": "#6f625b",
+    "gold": "#c5a678",
+    "gold-fg": "#2d1f18",
+    "border": "#e7dfdc"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:500;letter-spacing:0}h1{font-size:2.3rem}h2{font-size:1.9rem}h3{font-size:1.25rem}.display-2{font-size:1.6rem}.brand-name{font-size:1.15rem}.hero h1{font-size:2.5rem}.stats dt{font-size:1.8rem}.hero-doctor{font-size:clamp(1.6rem,4.00vw,2.4rem)}.day strong{font-size:1.3rem}.month-nav strong{font-size:1.15rem}.ft-phone{font-size:1.9rem}.ft-name,.ft-c .ft-name{font-size:1.6rem}.ftx-name{font-size:1.65rem}.legal h2{font-size:1.75rem}@media(max-width:640px){.legal h2{font-size:1.45rem}}@media(min-width:640px){h1{font-size:2.8rem}h2{font-size:2.1rem}}@media(min-width:768px){.hero h1{font-size:3.4rem}.stats dt{font-size:2.2rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 9s cubic-bezier(.22,1,.36,1) both}.hero::after{animation:th-veil 1.8s ease-out both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 900ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:130ms}.hero h1{animation-delay:260ms}.hero .lead{animation-delay:390ms}.hero-cta{animation-delay:520ms}.hero .stats{animation-delay:650ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 650ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:4s}}}@keyframes th-photo{from{opacity:1;transform:scale(1)}to{opacity:1;transform:scale(1.05)}}@keyframes th-photo-s{from{opacity:1;transform:scale(1.000)}to{opacity:1;transform:scale(1.025)}}@keyframes th-rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes th-veil{from{opacity:0.72}to{opacity:1}}"
+}

@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "orizont-marin",
+ "name": "Orizont Marin",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Autoritate medicală senină și claritate: albastru-egee, bleu-ceață și auriu nisipiu, cu titluri Libre Baskerville.",
+ "fonts": {
+  "display": "baskerville",
+  "sans": "sourcesans"
+ },
+ "radius": 6,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Egee și auriu",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#172536",
+    "card": "#ffffff",
+    "navy": "#1a3a5c",
+    "navy-light": "#2b537c",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#edf2f6",
+    "muted": "#f3f6f9",
+    "muted-fg": "#5b6b7c",
+    "gold": "#c49e59",
+    "gold-fg": "#172536",
+    "border": "#dae2ea"
+   }
+  },
+  {
+   "id": "petrol",
+   "name": "Petrol",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#132730",
+    "card": "#ffffff",
+    "navy": "#133e4f",
+    "navy-light": "#28576b",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#ecf2f6",
+    "muted": "#f2f6f8",
+    "muted-fg": "#5b6c75",
+    "gold": "#c49e59",
+    "gold-fg": "#132730",
+    "border": "#dae2e6"
+   }
+  },
+  {
+   "id": "indigo",
+   "name": "Indigo",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#212138",
+    "card": "#ffffff",
+    "navy": "#33335e",
+    "navy-light": "#4a4a7d",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#f0f1f7",
+    "muted": "#f5f5f9",
+    "muted-fg": "#66677a",
+    "gold": "#c49e59",
+    "gold-fg": "#212138",
+    "border": "#e0e0e8"
+   }
+  },
+  {
+   "id": "brad",
+   "name": "Brad",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#15291f",
+    "card": "#ffffff",
+    "navy": "#17422e",
+    "navy-light": "#2c5c44",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#edf3ef",
+    "muted": "#f3f7f4",
+    "muted-fg": "#5c6e64",
+    "gold": "#c49e59",
+    "gold-fg": "#15291f",
+    "border": "#dce3df"
+   }
+  },
+  {
+   "id": "pruna",
+   "name": "Prună",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#2c1f2b",
+    "card": "#ffffff",
+    "navy": "#472f45",
+    "navy-light": "#62465f",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#f5eff4",
+    "muted": "#f8f4f7",
+    "muted-fg": "#71656f",
+    "gold": "#c49e59",
+    "gold-fg": "#2c1f2b",
+    "border": "#e5dfe4"
+   }
+  },
+  {
+   "id": "grafit",
+   "name": "Grafit",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#232427",
+    "card": "#ffffff",
+    "navy": "#36393e",
+    "navy-light": "#4e5157",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#eff1f7",
+    "muted": "#f4f6f9",
+    "muted-fg": "#68696c",
+    "gold": "#c49e59",
+    "gold-fg": "#232427",
+    "border": "#dee1e8"
+   }
+  },
+  {
+   "id": "bordo",
+   "name": "Bordo",
+   "colors": {
+    "bg": "#fcfdfd",
+    "fg": "#351b1f",
+    "card": "#ffffff",
+    "navy": "#59262e",
+    "navy-light": "#773c44",
+    "navy-fg": "#f7f9fb",
+    "secondary": "#f7eff0",
+    "muted": "#f9f4f5",
+    "muted-fg": "#796264",
+    "gold": "#c49e59",
+    "gold-fg": "#351b1f",
+    "border": "#e7dedf"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:400;letter-spacing:0}h1{font-size:1.748rem}h2{font-size:1.444rem}h3{font-size:1.1rem}.display-2{font-size:1.216rem}.brand-name{font-size:0.874rem}.hero h1{font-size:1.9rem}.stats dt{font-size:1.368rem}.hero-doctor{font-size:clamp(1.216rem,3.04vw,1.824rem)}.day strong{font-size:0.988rem}.month-nav strong{font-size:0.874rem}.ft-phone{font-size:1.444rem}.ft-name,.ft-c .ft-name{font-size:1.216rem}.ftx-name{font-size:1.254rem}.legal h2{font-size:1.33rem}@media(max-width:640px){.legal h2{font-size:1.102rem}}@media(min-width:640px){h1{font-size:2.128rem}h2{font-size:1.596rem}}@media(min-width:768px){.hero h1{font-size:2.584rem}.stats dt{font-size:1.672rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 9s cubic-bezier(.22,1,.36,1) both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 750ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:110ms}.hero h1{animation-delay:220ms}.hero .lead{animation-delay:330ms}.hero-cta{animation-delay:440ms}.hero .stats{animation-delay:550ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 550ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:4s}}}@keyframes th-photo{from{opacity:0.45;transform:scale(1)}to{opacity:1;transform:scale(1.05)}}@keyframes th-photo-s{from{opacity:0.45;transform:scale(1.000)}to{opacity:1;transform:scale(1.025)}}@keyframes th-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}.btn{transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease}.cols-3 .card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}.cols-3 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}.gallery img:hover{transform:scale(1.03)}.nav-desktop a{position:relative}.nav-desktop a:hover,.nav-desktop a.is-active{border-color:transparent}.nav-desktop a::after{content:\"\";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.22,1,.36,1)}.nav-desktop a:hover::after,.nav-desktop a.is-active::after{transform:scaleX(1)}@media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.cols-3 .card,.gallery img,.section .photo{animation:th-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 22%}.site-header{animation:th-header linear both;animation-timeline:scroll();animation-range:0 140px}}}@keyframes th-reveal{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}@keyframes th-header{to{box-shadow:0 10px 28px -22px rgba(0,0,0,.5)}}"
+}

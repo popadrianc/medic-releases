@@ -1,0 +1,365 @@
+{
+ "schema": 1,
+ "themes": [
+  {
+   "slug": "echilibru-de-salvie",
+   "name": "Echilibru de Salvie",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Liniște, stabilitate și naturalețe matură: verde-măsliniu, salvie pală și accente de alamă stinsă, cu titluri Playfair Display.",
+   "sha256": "675903a35a91e6d30a6160a8c8a2968b32569256ac3a22f18a1a6137fa6a3c38",
+   "swatches": [
+    [
+     "#263c35",
+     "#b89655",
+     "#faf9f6"
+    ],
+    [
+     "#113c4d",
+     "#b89655",
+     "#faf9f6"
+    ],
+    [
+     "#16385c",
+     "#b89655",
+     "#faf9f6"
+    ],
+    [
+     "#452d43",
+     "#b89655",
+     "#faf9f6"
+    ],
+    [
+     "#34373c",
+     "#b89655",
+     "#faf9f6"
+    ],
+    [
+     "#4a3022",
+     "#b89655",
+     "#faf9f6"
+    ],
+    [
+     "#57242c",
+     "#b89655",
+     "#faf9f6"
+    ]
+   ]
+  },
+  {
+   "slug": "ritm-si-claritate",
+   "name": "Ritm și Claritate",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Precizia diagnosticului într-o atmosferă senină: albastru-petrol, alb-perlă și nisip auriu, cu titluri Newsreader.",
+   "sha256": "d9789cbbc7d7ff05f8bbddc6c7c01b4a4432ca127dcdd229c34de116d662bcf8",
+   "swatches": [
+    [
+     "#183b4e",
+     "#c8a870",
+     "#fbfdfe"
+    ],
+    [
+     "#16385c",
+     "#c8a870",
+     "#fbfdfe"
+    ],
+    [
+     "#223d32",
+     "#c8a870",
+     "#fbfdfe"
+    ],
+    [
+     "#452d43",
+     "#c8a870",
+     "#fbfdfe"
+    ],
+    [
+     "#34373c",
+     "#c8a870",
+     "#fbfdfe"
+    ],
+    [
+     "#31315c",
+     "#c8a870",
+     "#fbfdfe"
+    ],
+    [
+     "#4a3022",
+     "#c8a870",
+     "#fbfdfe"
+    ]
+   ]
+  },
+  {
+   "slug": "armonie-de-pruna-stinsa",
+   "name": "Armonie de Prună Stinsă",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Rafinată, empatică și discretă: prună-ardezie, alabastru cald și accente șampanie, cu titluri Cormorant Garamond.",
+   "sha256": "cebfa980935ef04bc782af0135f94994e4ad5e86343e7d4a34d942ca783c5ae6",
+   "swatches": [
+    [
+     "#3d2b3d",
+     "#c5a678",
+     "#fcfbf9"
+    ],
+    [
+     "#511f28",
+     "#c5a678",
+     "#fcfbf9"
+    ],
+    [
+     "#2d2c57",
+     "#c5a678",
+     "#fcfbf9"
+    ],
+    [
+     "#0b3748",
+     "#c5a678",
+     "#fcfbf9"
+    ],
+    [
+     "#1d392d",
+     "#c5a678",
+     "#fcfbf9"
+    ],
+    [
+     "#303237",
+     "#c5a678",
+     "#fcfbf9"
+    ],
+    [
+     "#452b1e",
+     "#c5a678",
+     "#fcfbf9"
+    ]
+   ]
+  },
+  {
+   "slug": "caldura-de-chihlimbar",
+   "name": "Căldură de Chihlimbar",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Primitoare, caldă și ancorată: cărbune cald, ivoriu și chihlimbar mat, cu titluri Lora.",
+   "sha256": "c1adc5fad2ef643bab16928a5670591a50dd0910d0c7d17b94861b3ffe7e12d6",
+   "swatches": [
+    [
+     "#2d2926",
+     "#b98042",
+     "#fdfbf7"
+    ],
+    [
+     "#3c2315",
+     "#b98042",
+     "#fdfbf7"
+    ],
+    [
+     "#272a2f",
+     "#b98042",
+     "#fdfbf7"
+    ],
+    [
+     "#153025",
+     "#b98042",
+     "#fdfbf7"
+    ],
+    [
+     "#012f3f",
+     "#b98042",
+     "#fdfbf7"
+    ],
+    [
+     "#382036",
+     "#b98042",
+     "#fdfbf7"
+    ],
+    [
+     "#481720",
+     "#b98042",
+     "#fdfbf7"
+    ]
+   ]
+  },
+  {
+   "slug": "orizont-marin",
+   "name": "Orizont Marin",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Autoritate medicală senină și claritate: albastru-egee, bleu-ceață și auriu nisipiu, cu titluri Libre Baskerville.",
+   "sha256": "8c135fc90a9697f9641d6dfebf37cc057c29ce9e0a182074debc65ca616081d7",
+   "swatches": [
+    [
+     "#1a3a5c",
+     "#c49e59",
+     "#fcfdfd"
+    ],
+    [
+     "#133e4f",
+     "#c49e59",
+     "#fcfdfd"
+    ],
+    [
+     "#33335e",
+     "#c49e59",
+     "#fcfdfd"
+    ],
+    [
+     "#17422e",
+     "#c49e59",
+     "#fcfdfd"
+    ],
+    [
+     "#472f45",
+     "#c49e59",
+     "#fcfdfd"
+    ],
+    [
+     "#36393e",
+     "#c49e59",
+     "#fcfdfd"
+    ],
+    [
+     "#59262e",
+     "#c49e59",
+     "#fcfdfd"
+    ]
+   ]
+  },
+  {
+   "slug": "alabastru-si-bronz",
+   "name": "Alabastru și Bronz",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Eleganță discretă, cu aspect editorial modern: grafit, piatră deschisă și bronz periat, cu titluri Instrument Serif.",
+   "sha256": "a748674f085d1ccc473e496a97821a0cd6944d443f44d4764b9d89da79e39b21",
+   "swatches": [
+    [
+     "#2b2e34",
+     "#a67c52",
+     "#f9f8f6"
+    ],
+    [
+     "#342c27",
+     "#a67c52",
+     "#f9f8f6"
+    ],
+    [
+     "#0c2f52",
+     "#a67c52",
+     "#f9f8f6"
+    ],
+    [
+     "#193429",
+     "#a67c52",
+     "#f9f8f6"
+    ],
+    [
+     "#3c243a",
+     "#a67c52",
+     "#f9f8f6"
+    ],
+    [
+     "#053344",
+     "#a67c52",
+     "#f9f8f6"
+    ],
+    [
+     "#4c1b24",
+     "#a67c52",
+     "#f9f8f6"
+    ]
+   ]
+  },
+  {
+   "slug": "vitalitate-metabolica",
+   "name": "Vitalitate Metabolică",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Energie echilibrată și profesionalism cald: verde-brad, alb-unt și argilă caldă, cu titluri Fraunces.",
+   "sha256": "eaa3e29a43c8069a9a5ff9c7fcb32d57901378559983d06e2bbf11fe00da79e8",
+   "swatches": [
+    [
+     "#1b3b2f",
+     "#b86f52",
+     "#fdfcf9"
+    ],
+    [
+     "#0d394a",
+     "#b86f52",
+     "#fdfcf9"
+    ],
+    [
+     "#133559",
+     "#b86f52",
+     "#fdfcf9"
+    ],
+    [
+     "#2e381e",
+     "#b86f52",
+     "#fdfcf9"
+    ],
+    [
+     "#422a40",
+     "#b86f52",
+     "#fdfcf9"
+    ],
+    [
+     "#313439",
+     "#b86f52",
+     "#fdfcf9"
+    ],
+    [
+     "#472d1f",
+     "#b86f52",
+     "#fdfcf9"
+    ]
+   ]
+  },
+  {
+   "slug": "liniste-de-dimineata",
+   "name": "Liniște de Dimineață",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Luminoasă, blândă și foarte aerisită: ardezie-albastru, porțelan și taupe auriu, cu titluri Merriweather.",
+   "sha256": "de054a8e31548d8a48e5fcdd77c991a5056d7051095f0c0f6b7087b6675d8e63",
+   "swatches": [
+    [
+     "#2c4257",
+     "#b89b72",
+     "#fcfdfe"
+    ],
+    [
+     "#1b4557",
+     "#b89b72",
+     "#fcfdfe"
+    ],
+    [
+     "#2b473b",
+     "#b89b72",
+     "#fcfdfe"
+    ],
+    [
+     "#4f364c",
+     "#b89b72",
+     "#fcfdfe"
+    ],
+    [
+     "#3d4045",
+     "#b89b72",
+     "#fcfdfe"
+    ],
+    [
+     "#3a3a66",
+     "#b89b72",
+     "#fcfdfe"
+    ],
+    [
+     "#54392b",
+     "#b89b72",
+     "#fcfdfe"
+    ]
+   ]
+  }
+ ]
+}
