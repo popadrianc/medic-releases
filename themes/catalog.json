@@ -4,10 +4,10 @@
   {
    "slug": "echilibru-de-salvie",
    "name": "Echilibru de Salvie",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Liniște, stabilitate și naturalețe matură: verde-măsliniu, salvie pală și accente de alamă stinsă, cu titluri Playfair Display.",
-   "sha256": "675903a35a91e6d30a6160a8c8a2968b32569256ac3a22f18a1a6137fa6a3c38",
+   "description": "Luminoasă și naturală: prima secțiune pe fundal deschis, cu fotografia întreagă într-un cadru lat, meniu cu pastile și carduri moi. Verde-măsliniu, salvie și alamă.",
+   "sha256": "0500bdf17a114325a9eaed49f7c0ddb310eb139997525eb1d2565e84217f863a",
    "swatches": [
     [
      "#263c35",
@@ -49,10 +49,10 @@
   {
    "slug": "ritm-si-claritate",
    "name": "Ritm și Claritate",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Precizia diagnosticului într-o atmosferă senină: albastru-petrol, alb-perlă și nisip auriu, cu titluri Newsreader.",
-   "sha256": "d9789cbbc7d7ff05f8bbddc6c7c01b4a4432ca127dcdd229c34de116d662bcf8",
+   "description": "Precisă și ordonată: text pe un panou petrol în stânga, fotografia în dreapta, carduri numerotate cu muchie aurie și titluri aliniate la stânga.",
+   "sha256": "c51282005bd888c36cb16cffdfb1d2cfad5beb91a3e2a86a8274be483bd77c74",
    "swatches": [
     [
      "#183b4e",
@@ -94,10 +94,10 @@
   {
    "slug": "armonie-de-pruna-stinsa",
    "name": "Armonie de Prună Stinsă",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Rafinată, empatică și discretă: prună-ardezie, alabastru cald și accente șampanie, cu titluri Cormorant Garamond.",
-   "sha256": "cebfa980935ef04bc782af0135f94994e4ad5e86343e7d4a34d942ca783c5ae6",
+   "description": "Rafinată și simetrică: prima secțiune centrată peste fotografie, titluri centrate și carduri fără chenar, despărțite de linii șampanie.",
+   "sha256": "f49330c8bed61338976c9e70a72c894a2717d77eb0b49e6daa8f61615c7f3357",
    "swatches": [
     [
      "#3d2b3d",
@@ -139,10 +139,10 @@
   {
    "slug": "caldura-de-chihlimbar",
    "name": "Căldură de Chihlimbar",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Primitoare, caldă și ancorată: cărbune cald, ivoriu și chihlimbar mat, cu titluri Lora.",
-   "sha256": "c1adc5fad2ef643bab16928a5670591a50dd0910d0c7d17b94861b3ffe7e12d6",
+   "description": "Primitoare și caldă: textul stă într-un panou de sticlă fumurie peste fotografia vizibilă, cu butoane rotunde și carduri mari, rotunjite.",
+   "sha256": "702ccbec0406782805bb8d500e3ca128e34a9a852dc3f15fff975a3271f5e598",
    "swatches": [
     [
      "#2d2926",
@@ -184,10 +184,10 @@
   {
    "slug": "orizont-marin",
    "name": "Orizont Marin",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Autoritate medicală senină și claritate: albastru-egee, bleu-ceață și auriu nisipiu, cu titluri Libre Baskerville.",
-   "sha256": "8c135fc90a9697f9641d6dfebf37cc057c29ce9e0a182074debc65ca616081d7",
+   "description": "Senină și sigură: fotografia în stânga, textul pe un panou albastru-egee în dreapta și carduri cu linie aurie sus.",
+   "sha256": "1f1127eafe5f303632d05aceef0af9d8903a5d4ba6e449f1639f672e16125088",
    "swatches": [
     [
      "#1a3a5c",
@@ -229,10 +229,10 @@
   {
    "slug": "alabastru-si-bronz",
    "name": "Alabastru și Bronz",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Eleganță discretă, cu aspect editorial modern: grafit, piatră deschisă și bronz periat, cu titluri Instrument Serif.",
-   "sha256": "a748674f085d1ccc473e496a97821a0cd6944d443f44d4764b9d89da79e39b21",
+   "description": "Editorială și sobră: titlu foarte mare pe fundal de piatră deschisă, fotografia în jumătatea dreaptă, colțuri drepte și carduri numerotate.",
+   "sha256": "bb50b66ff7c9facbfecd7a1c43d3b6221ce49f0b6634118a6c6753a17b139532",
    "swatches": [
     [
      "#2b2e34",
@@ -274,10 +274,10 @@
   {
    "slug": "vitalitate-metabolica",
    "name": "Vitalitate Metabolică",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Energie echilibrată și profesionalism cald: verde-brad, alb-unt și argilă caldă, cu titluri Fraunces.",
-   "sha256": "eaa3e29a43c8069a9a5ff9c7fcb32d57901378559983d06e2bbf11fe00da79e8",
+   "description": "Energică și caldă: prima secțiune verde-brad cu marginea de jos oblică și o lumină caldă, meniu cu pastile, butoane și carduri rotunde.",
+   "sha256": "07c9c22bba6f52e3990a57577ec5ea56f72d7392aaf79b00b60ffb5235ee7af1",
    "swatches": [
     [
      "#1b3b2f",
@@ -319,10 +319,10 @@
   {
    "slug": "liniste-de-dimineata",
    "name": "Liniște de Dimineață",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Luminoasă, blândă și foarte aerisită: ardezie-albastru, porțelan și taupe auriu, cu titluri Merriweather.",
-   "sha256": "de054a8e31548d8a48e5fcdd77c991a5056d7051095f0c0f6b7087b6675d8e63",
+   "description": "Aerisită și blândă: prima secțiune centrată, pe fundal de porțelan prin care fotografia se întrevede, titluri centrate și fotografii în arcadă.",
+   "sha256": "11f212ba2b53cdd0729fa4202f9c6469d9af60b8daa8f2e92b3613c1294e19dc",
    "swatches": [
     [
      "#2c4257",
@@ -364,10 +364,55 @@
   {
    "slug": "ninja",
    "name": "Ninja",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Calm și disciplină de inspirație japoneză: antet de tuș, munți stilizați și soare vermillion în prima secțiune, accente aurii, cu titluri Cormorant Garamond.",
-   "sha256": "2c19eaaf5526c2446c55fc0b2a306c265d1d756227920a621fd39660ff1ef62f",
+   "description": "Calm și disciplină de inspirație japoneză: antet de tuș, munți care se ridică în prima secțiune, butoane cu colțuri ușor rotunjite și accente aurii.",
+   "sha256": "74a24ab37e65f4cff7a4a521190cce1d1bd72f9f1b85d0ff2c9640aa86327de0",
+   "swatches": [
+    [
+     "#0c171e",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#120e36",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#001d0b",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#220c20",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#1b1410",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#2f010c",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#001536",
+     "#dfb059",
+     "#f7f5f0"
+    ]
+   ]
+  },
+  {
+   "slug": "ninja-zen",
+   "name": "Ninja Zen",
+   "version": "2.0",
+   "min_site": "2.5",
+   "description": "Tema Ninja fără munți: antet de tuș, fotografia liberă în prima secțiune, butoane cu colțuri ușor rotunjite și accente aurii.",
+   "sha256": "a294f4f2224bd6498cbc674917dc726dc609f437e88a1ea7d4259d78bfd155e0",
    "swatches": [
     [
      "#0c171e",
@@ -409,10 +454,10 @@
   {
    "slug": "special",
    "name": "Special",
-   "version": "1.0",
+   "version": "2.0",
    "min_site": "2.5",
-   "description": "Modernă, curată și cinematică: albastru-cerneală, alb clinic și mentă, cu o deschidere lentă a fotografiei și titluri Plus Jakarta Sans.",
-   "sha256": "6b8bd5b1030d3ad9c89a1c718fe87eab7e5c1b0065de07ec74547f4909a020f5",
+   "description": "Modernă și cinematică: fotografia mare sus, textul jos peste o trecere spre albastru-cerneală, lumină în mișcare, antet închis și accente de mentă.",
+   "sha256": "bd8ce31694e9428ecc2391c5b706cacad8403c46132838d6c83dcdce126250aa",
    "swatches": [
     [
      "#0e3147",
