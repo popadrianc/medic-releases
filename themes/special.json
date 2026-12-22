@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "special",
+ "name": "Special",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Modernă, curată și cinematică: albastru-cerneală, alb clinic și mentă, cu o deschidere lentă a fotografiei și titluri Plus Jakarta Sans.",
+ "fonts": {
+  "display": "jakarta",
+  "sans": "inter"
+ },
+ "radius": 12,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Cerneală și mentă",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#14232e",
+    "card": "#ffffff",
+    "navy": "#0e3147",
+    "navy-light": "#1b4f6b",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#ecf3f5",
+    "muted": "#f2f6f8",
+    "muted-fg": "#566873",
+    "gold": "#49b8a6",
+    "gold-fg": "#0b2530",
+    "border": "#d9e3e8"
+   }
+  },
+  {
+   "id": "indigo",
+   "name": "Indigo",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#1e1f34",
+    "card": "#ffffff",
+    "navy": "#292752",
+    "navy-light": "#434375",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#f0f1f7",
+    "muted": "#f5f5f9",
+    "muted-fg": "#626376",
+    "gold": "#49b8a6",
+    "gold-fg": "#1e1f35",
+    "border": "#e0e0e8"
+   }
+  },
+  {
+   "id": "marin",
+   "name": "Marin",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#122234",
+    "card": "#ffffff",
+    "navy": "#0c2f52",
+    "navy-light": "#254b75",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#eef2f7",
+    "muted": "#f3f6f9",
+    "muted-fg": "#596776",
+    "gold": "#49b8a6",
+    "gold-fg": "#122335",
+    "border": "#dde2e8"
+   }
+  },
+  {
+   "id": "pruna",
+   "name": "Prună",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#291c27",
+    "card": "#ffffff",
+    "navy": "#3c243a",
+    "navy-light": "#5b3f58",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#f5f0f4",
+    "muted": "#f7f4f7",
+    "muted-fg": "#6d616b",
+    "gold": "#49b8a6",
+    "gold-fg": "#291d28",
+    "border": "#e5dfe4"
+   }
+  },
+  {
+   "id": "grafit",
+   "name": "Grafit",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#202124",
+    "card": "#ffffff",
+    "navy": "#2b2e33",
+    "navy-light": "#474950",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#eff2f7",
+    "muted": "#f4f5f9",
+    "muted-fg": "#646568",
+    "gold": "#49b8a6",
+    "gold-fg": "#202224",
+    "border": "#dee1e8"
+   }
+  },
+  {
+   "id": "brad",
+   "name": "Brad",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#12261c",
+    "card": "#ffffff",
+    "navy": "#0a3723",
+    "navy-light": "#25543d",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#edf3f0",
+    "muted": "#f3f6f4",
+    "muted-fg": "#586a60",
+    "gold": "#49b8a6",
+    "gold-fg": "#13271c",
+    "border": "#dce3df"
+   }
+  },
+  {
+   "id": "bordo",
+   "name": "Bordo",
+   "colors": {
+    "bg": "#fafcfd",
+    "fg": "#32181c",
+    "card": "#ffffff",
+    "navy": "#4c1b24",
+    "navy-light": "#6f353d",
+    "navy-fg": "#f4f8fa",
+    "secondary": "#f7eff0",
+    "muted": "#f9f4f4",
+    "muted-fg": "#755e60",
+    "gold": "#49b8a6",
+    "gold-fg": "#33191c",
+    "border": "#e8dfdf"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:600;letter-spacing:0}h1{font-size:1.702rem}h2{font-size:1.406rem}h3{font-size:1.087rem}.display-2{font-size:1.184rem}.brand-name{font-size:0.851rem}.hero h1{font-size:1.85rem}.stats dt{font-size:1.332rem}.hero-doctor{font-size:clamp(1.184rem,2.96vw,1.776rem)}.day strong{font-size:0.962rem}.month-nav strong{font-size:0.851rem}.ft-phone{font-size:1.406rem}.ft-name,.ft-c .ft-name{font-size:1.184rem}.ftx-name{font-size:1.221rem}.legal h2{font-size:1.295rem}@media(max-width:640px){.legal h2{font-size:1.073rem}}@media(min-width:640px){h1{font-size:2.072rem}h2{font-size:1.554rem}}@media(min-width:768px){.hero h1{font-size:2.516rem}.stats dt{font-size:1.628rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 14s cubic-bezier(.22,1,.36,1) both}.hero::after{animation:th-veil 1.8s ease-out both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 900ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:120ms}.hero h1{animation-delay:240ms}.hero .lead{animation-delay:360ms}.hero-cta{animation-delay:480ms}.hero .stats{animation-delay:600ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 600ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:7s}}}@keyframes th-photo{from{opacity:1;transform:scale(1.1)}to{opacity:1;transform:scale(1)}}@keyframes th-photo-s{from{opacity:1;transform:scale(1.050)}to{opacity:1;transform:scale(1.000)}}@keyframes th-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes th-veil{from{opacity:0.5}to{opacity:1}}.btn{transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease}.cols-3 .card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}.cols-3 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}.gallery img:hover{transform:scale(1.03)}.nav-desktop a{position:relative}.nav-desktop a:hover,.nav-desktop a.is-active{border-color:transparent}.nav-desktop a::after{content:\"\";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.22,1,.36,1)}.nav-desktop a:hover::after,.nav-desktop a.is-active::after{transform:scaleX(1)}@media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.cols-3 .card,.gallery img,.section .photo{animation:th-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 22%}.site-header{animation:th-header linear both;animation-timeline:scroll();animation-range:0 140px}}}@keyframes th-reveal{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}@keyframes th-header{to{box-shadow:0 10px 28px -22px rgba(0,0,0,.5)}}h1,h2,h3,h4{letter-spacing:-.012em}.hero::before{content:\"\";position:absolute;inset:-18%;z-index:1;pointer-events:none;background:radial-gradient(40% 48% at 80% 30%,color-mix(in srgb,var(--gold) 24%,transparent),transparent 70%),radial-gradient(36% 44% at 62% 88%,color-mix(in srgb,var(--navy-light) 62%,transparent),transparent 70%)}.cols-3 .card{border-top:2px solid var(--gold)}@media(prefers-reduced-motion:no-preference){@media(min-width:768px){.hero::before{animation:th-glow 18s ease-in-out 2 alternate both}}@supports (animation-timeline:view()){.rule-gold{animation:th-rule linear both;animation-timeline:view();animation-range:entry 10% cover 30%;transform-origin:left}.center .rule-gold{transform-origin:center}}}@keyframes th-glow{from{transform:translate3d(-3%,2%,0) scale(1)}to{transform:translate3d(4%,-3%,0) scale(1.1)}}@keyframes th-rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+}

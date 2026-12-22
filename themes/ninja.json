@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "slug": "ninja",
+ "name": "Ninja",
+ "version": "1.0",
+ "author": "Cabinet",
+ "min_site": "2.5",
+ "description": "Calm și disciplină de inspirație japoneză: antet de tuș, munți stilizați și soare vermillion în prima secțiune, accente aurii, cu titluri Cormorant Garamond.",
+ "fonts": {
+  "display": "cormorant",
+  "sans": "jakarta"
+ },
+ "radius": 10,
+ "palettes": [
+  {
+   "id": "original",
+   "name": "Tuș și aur",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#1a1d21",
+    "card": "#ffffff",
+    "navy": "#0c171e",
+    "navy-light": "#1d303b",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#efece4",
+    "muted": "#f3f1eb",
+    "muted-fg": "#5f646a",
+    "gold": "#dfb059",
+    "gold-fg": "#0c171e",
+    "border": "#e0dcd2"
+   }
+  },
+  {
+   "id": "indigo",
+   "name": "Indigo",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#1a1a30",
+    "card": "#ffffff",
+    "navy": "#120e36",
+    "navy-light": "#282655",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#ebecf2",
+    "muted": "#f0f1f4",
+    "muted-fg": "#606275",
+    "gold": "#dfb059",
+    "gold-fg": "#120e36",
+    "border": "#dbdce3"
+   }
+  },
+  {
+   "id": "brad",
+   "name": "Brad",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#0e2217",
+    "card": "#ffffff",
+    "navy": "#001d0b",
+    "navy-light": "#023721",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#e8eeea",
+    "muted": "#eef2f0",
+    "muted-fg": "#57685e",
+    "gold": "#dfb059",
+    "gold-fg": "#001d0b",
+    "border": "#d7deda"
+   }
+  },
+  {
+   "id": "pruna",
+   "name": "Prună",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#241823",
+    "card": "#ffffff",
+    "navy": "#220c20",
+    "navy-light": "#3d233a",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#efeaef",
+    "muted": "#f3f0f3",
+    "muted-fg": "#6b5f6a",
+    "gold": "#dfb059",
+    "gold-fg": "#220c20",
+    "border": "#e0dadf"
+   }
+  },
+  {
+   "id": "espresso",
+   "name": "Espresso",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#201c19",
+    "card": "#ffffff",
+    "navy": "#1b1410",
+    "navy-light": "#342b26",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#f1ebe7",
+    "muted": "#f4f0ee",
+    "muted-fg": "#666360",
+    "gold": "#dfb059",
+    "gold-fg": "#1b1410",
+    "border": "#e2dbd6"
+   }
+  },
+  {
+   "id": "bordo",
+   "name": "Bordo",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#2d1418",
+    "card": "#ffffff",
+    "navy": "#2f010c",
+    "navy-light": "#4e1722",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#f1eaeb",
+    "muted": "#f4f0f0",
+    "muted-fg": "#745d5f",
+    "gold": "#dfb059",
+    "gold-fg": "#2f010c",
+    "border": "#e3dada"
+   }
+  },
+  {
+   "id": "marin",
+   "name": "Marin",
+   "colors": {
+    "bg": "#f7f5f0",
+    "fg": "#0d1e2f",
+    "card": "#ffffff",
+    "navy": "#001536",
+    "navy-light": "#052e55",
+    "navy-fg": "#f5f1e8",
+    "secondary": "#e8edf2",
+    "muted": "#eff1f4",
+    "muted-fg": "#576575",
+    "gold": "#dfb059",
+    "gold-fg": "#001536",
+    "border": "#d8dde3"
+   }
+  }
+ ],
+ "css": "h1,h2,h3,h4{font-weight:500;letter-spacing:0}h1{font-size:2.3rem}h2{font-size:1.9rem}h3{font-size:1.25rem}.display-2{font-size:1.6rem}.brand-name{font-size:1.15rem}.hero h1{font-size:2.5rem}.stats dt{font-size:1.8rem}.hero-doctor{font-size:clamp(1.6rem,4.00vw,2.4rem)}.day strong{font-size:1.3rem}.month-nav strong{font-size:1.15rem}.ft-phone{font-size:1.9rem}.ft-name,.ft-c .ft-name{font-size:1.6rem}.ftx-name{font-size:1.65rem}.legal h2{font-size:1.75rem}@media(max-width:640px){.legal h2{font-size:1.45rem}}@media(min-width:640px){h1{font-size:2.8rem}h2{font-size:2.1rem}}@media(min-width:768px){.hero h1{font-size:3.4rem}.stats dt{font-size:2.2rem}}.hero{background:var(--navy)}@media(prefers-reduced-motion:no-preference){.hero img{animation:th-photo 12s cubic-bezier(.22,1,.36,1) both}.hero-inner .eyebrow,.hero-doctor,.hero h1,.hero .lead,.hero-cta,.hero .stats{animation:th-rise 900ms cubic-bezier(.22,1,.36,1) both}.hero-doctor{animation-delay:130ms}.hero h1{animation-delay:260ms}.hero .lead{animation-delay:390ms}.hero-cta{animation-delay:520ms}.hero .stats{animation-delay:650ms}.hero .stats{position:relative;border-top-color:transparent}.hero .stats::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(255,255,255,.18) 55%);transform-origin:left;animation:th-line 1.2s 650ms cubic-bezier(.22,1,.36,1) both}@media(max-width:767px){.hero img{animation-name:th-photo-s;animation-duration:6s}}}@keyframes th-photo{from{opacity:0.3;transform:scale(1.07)}to{opacity:1;transform:scale(1)}}@keyframes th-photo-s{from{opacity:0.3;transform:scale(1.035)}to{opacity:1;transform:scale(1.000)}}@keyframes th-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes th-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}.btn{transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease}.cols-3 .card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}.cols-3 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}.gallery img:hover{transform:scale(1.03)}.nav-desktop a{position:relative}.nav-desktop a:hover,.nav-desktop a.is-active{border-color:transparent}.nav-desktop a::after{content:\"\";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.22,1,.36,1)}.nav-desktop a:hover::after,.nav-desktop a.is-active::after{transform:scaleX(1)}@media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.cols-3 .card,.gallery img,.section .photo{animation:th-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 22%}.site-header{animation:th-header linear both;animation-timeline:scroll();animation-range:0 140px}}}@keyframes th-reveal{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}@keyframes th-header{to{box-shadow:0 10px 28px -22px rgba(0,0,0,.5)}}.site-header{background:var(--navy);background:color-mix(in srgb,var(--navy) 90%,transparent);border-bottom-color:rgba(255,255,255,.1)}.brand-name{color:var(--navy-fg);letter-spacing:.04em}.brand-name .muted{color:var(--navy-fg);opacity:.66}.nav-desktop a{color:var(--navy-fg);opacity:.74;transition:opacity .2s ease}.nav-desktop a:hover,.nav-desktop a.is-active{color:var(--navy-fg);opacity:1}.burger{border-color:rgba(255,255,255,.24)}.burger span{background:var(--navy-fg)}.nav-mobile{border-top-color:rgba(255,255,255,.1)}.nav-mobile a{color:var(--navy-fg);border-bottom-color:rgba(255,255,255,.1)}.btn{border-radius:999px}.eyebrow{letter-spacing:.25em}.rule-gold{background:linear-gradient(90deg,#c8452f 0 1.1rem,transparent 1.1rem 1.5rem,var(--gold) 1.5rem)}.hero h1,.hero .lead{text-shadow:0 4px 30px rgba(0,0,0,.6)}.hero::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:clamp(150px,30vw,330px);z-index:1;pointer-events:none;background:linear-gradient(to top,var(--navy),transparent 34%),conic-gradient(from 117deg at 10% 64%,color-mix(in srgb,var(--navy) 90%,#000) 0 126deg,transparent 126.8deg),conic-gradient(from 113deg at 37% 78%,color-mix(in srgb,var(--navy) 90%,#000) 0 134deg,transparent 134.8deg),conic-gradient(from 119deg at 62% 60%,color-mix(in srgb,var(--navy) 90%,#000) 0 122deg,transparent 122.8deg),conic-gradient(from 115deg at 90% 72%,color-mix(in srgb,var(--navy) 90%,#000) 0 130deg,transparent 130.8deg),conic-gradient(from 123deg at 26% 34%,color-mix(in srgb,var(--navy-light) 58%,transparent) 0 114deg,transparent 114.8deg),conic-gradient(from 119deg at 51% 46%,color-mix(in srgb,var(--navy-light) 58%,transparent) 0 122deg,transparent 122.8deg),conic-gradient(from 125deg at 79% 20%,color-mix(in srgb,var(--navy-light) 58%,transparent) 0 110deg,transparent 110.8deg),radial-gradient(circle at 90% 13%,rgba(200,69,47,.82) 0,rgba(200,69,47,.82) clamp(13px,2.3vw,30px),transparent calc(clamp(13px,2.3vw,30px) + 1px))}@media(min-width:900px){.hero::after{background:linear-gradient(100deg,var(--cover-overlay) 38%,transparent 150%)}}@media(prefers-reduced-motion:no-preference){.hero::before{animation:th-ridge 1.8s cubic-bezier(.22,1,.36,1) both}}@keyframes th-ridge{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}"
+}

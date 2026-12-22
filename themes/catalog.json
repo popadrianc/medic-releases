@@ -360,6 +360,96 @@
      "#fcfdfe"
     ]
    ]
+  },
+  {
+   "slug": "ninja",
+   "name": "Ninja",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Calm și disciplină de inspirație japoneză: antet de tuș, munți stilizați și soare vermillion în prima secțiune, accente aurii, cu titluri Cormorant Garamond.",
+   "sha256": "2c19eaaf5526c2446c55fc0b2a306c265d1d756227920a621fd39660ff1ef62f",
+   "swatches": [
+    [
+     "#0c171e",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#120e36",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#001d0b",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#220c20",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#1b1410",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#2f010c",
+     "#dfb059",
+     "#f7f5f0"
+    ],
+    [
+     "#001536",
+     "#dfb059",
+     "#f7f5f0"
+    ]
+   ]
+  },
+  {
+   "slug": "special",
+   "name": "Special",
+   "version": "1.0",
+   "min_site": "2.5",
+   "description": "Modernă, curată și cinematică: albastru-cerneală, alb clinic și mentă, cu o deschidere lentă a fotografiei și titluri Plus Jakarta Sans.",
+   "sha256": "6b8bd5b1030d3ad9c89a1c718fe87eab7e5c1b0065de07ec74547f4909a020f5",
+   "swatches": [
+    [
+     "#0e3147",
+     "#49b8a6",
+     "#fafcfd"
+    ],
+    [
+     "#292752",
+     "#49b8a6",
+     "#fafcfd"
+    ],
+    [
+     "#0c2f52",
+     "#49b8a6",
+     "#fafcfd"
+    ],
+    [
+     "#3c243a",
+     "#49b8a6",
+     "#fafcfd"
+    ],
+    [
+     "#2b2e33",
+     "#49b8a6",
+     "#fafcfd"
+    ],
+    [
+     "#0a3723",
+     "#49b8a6",
+     "#fafcfd"
+    ],
+    [
+     "#4c1b24",
+     "#49b8a6",
+     "#fafcfd"
+    ]
+   ]
   }
  ]
 }
